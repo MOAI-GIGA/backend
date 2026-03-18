@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: giga-school-priority
+Version: 0.1.0
+Summary: Pipeline to build school priority indices from climate, social, and access layers
+Requires-Python: >=3.10

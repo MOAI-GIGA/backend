@@ -1,0 +1,12 @@
+README.md
+pyproject.toml
+src/giga_priority/__init__.py
+src/giga_priority/export.py
+src/giga_priority/indices.py
+src/giga_priority/scaling.py
+src/giga_priority/scenarios.py
+src/giga_priority/utils.py
+src/giga_school_priority.egg-info/PKG-INFO
+src/giga_school_priority.egg-info/SOURCES.txt
+src/giga_school_priority.egg-info/dependency_links.txt
+src/giga_school_priority.egg-info/top_level.txt

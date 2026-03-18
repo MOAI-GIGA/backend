@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "giga-school-priority"
+version = "0.1.0"
+description = "Pipeline to build school priority indices from climate, social, and access layers"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
