@@ -266,4 +266,4 @@ Large datasets are excluded via `.gitignore`.
 
 # License
 
-Internal GIGA / MOAI Analytics research prototype.
+MIT GIGA / MOAI Analytics research prototype.
