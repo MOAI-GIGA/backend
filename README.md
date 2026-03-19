@@ -266,4 +266,4 @@ Large datasets are excluded via `.gitignore`.
 
 # License
 
-MIT GIGA / MOAI Analytics research prototype.
+[MIT](LICENSE) — Copyright © 2025–2026 MOAI Analytics · GIGA UNICEF–ITU
